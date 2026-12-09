@@ -5,6 +5,6 @@
 
 [![My Stats](https://github-readme-stats-fast.vercel.app/api?username=dawitlabs)](https://github.com/dawitlabs)
 
-![Commit streak](https://img.shields.io/badge/commit%20streak-23%20days-007ec6?style=flat-square)
+![Commit streak](https://img.shields.io/badge/commit%20streak-24%20days-007ec6?style=flat-square)
 
 # Omarchy
